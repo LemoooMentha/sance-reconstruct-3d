@@ -1,0 +1,13 @@
+interface:
+  display_name: 山子 SANCE · 实物三维还原与修模
+  short_description: 山子 SANCE 设计工作室出品。用实拍照片和视频校准灰模，保留大形与自然起伏，复核孔道和各角度变化
+  default_prompt: 用 $sance-reconstruct-3d 对照实拍修整这件实物的灰模，保留已确认的形体，检查所有可见面并交付一版。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
